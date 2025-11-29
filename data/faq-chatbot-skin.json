@@ -1,0 +1,141 @@
+{
+  "greeting": [
+    {
+      "question": "Hello",
+      "answer": "Hello! How can I assist you with skin diseases?"
+    },
+    {
+      "question": "Good morning",
+      "answer": "Good morning! How can I assist you with skin diseases?"
+    },
+    {
+      "question": "Good afternoon",
+      "answer": "Good afternoon! How can I assist you with skin diseases?"
+    },
+    {
+      "question": "Good evening",
+      "answer": "Good evening! How can I assist you with skin diseases?"
+    },
+    {
+      "question": "Please help me",
+      "answer": "How can I help you? Please feel free to ask."
+    }
+  ],
+  "fitur_aplikasi": [
+    {
+      "question": "How to use the image detection feature?",
+      "answer": "Simply upload a photo of the skin you want to check, and DermaBot will process the image and provide a prediction of the skin disease type."
+    },
+    {
+      "question": "What is the FAQ chatbot?",
+      "answer": "The FAQ chatbot is a feature to ask questions about skin diseases. DermaBot will answer based on a collection of questions and answers compiled by the team."
+    },
+    {
+      "question": "Is my image data stored?",
+      "answer": "No, the images you upload are used temporarily for detection purposes and are not stored by the system."
+    }
+  ],
+  "tentang_dermabot": [
+    {
+      "question": "Who is DermaBot?",
+      "answer": "DermaBot is a virtual assistant designed to help you recognize skin diseases through image detection and answer general questions about skin health."
+    },
+    {
+      "question": "What can DermaBot do?",
+      "answer": "DermaBot can help you predict the type of skin disease from images and provide information and education through an interactive chatbot."
+    },
+    {
+      "question": "How does DermaBot work?",
+      "answer": "DermaBot uses deep learning technology to process images and predict the type of skin disease, and utilizes FAQ data to answer questions automatically."
+    },
+    {
+      "question": "Can DermaBot replace a doctor?",
+      "answer": "No, DermaBot only provides initial predictions and general information. For accurate diagnosis and treatment, consult a dermatologist."
+    }
+  ],
+  "penyakit": [
+    {
+      "question": "Can melanoma be cured?",
+      "answer": "If detected early, melanoma can be cured through medical removal. However, if it has spread, treatment becomes more complex."
+    },
+    {
+      "question": "What is melanoma?",
+      "answer": "Melanoma is the most serious and dangerous type of skin cancer. It develops in pigment-producing cells (melanocytes) and can spread to other parts of the body."
+    },
+    {
+      "question": "What is basal cell carcinoma?",
+      "answer": "Basal Cell Carcinoma is a type of skin cancer that grows very slowly and rarely spreads. Although it rarely causes death, it can damage surrounding skin tissue."
+    },
+    {
+      "question": "What is actinic keratosis?",
+      "answer": "Actinic Keratosis is a skin lesion formed due to excessive sun exposure. This lesion has the potential to develop into skin cancer if not treated."
+    },
+    {
+      "question": "What is benign keratosis?",
+      "answer": "Benign Keratosis-like lesions are benign skin lumps that are harmless and usually do not require treatment unless they cause irritation or change in shape."
+    },
+    {
+      "question": "What is dermatofibroma?",
+      "answer": "Dermatofibroma is a benign skin lump that often appears on the legs and arms. This lump is harmless and usually does not require treatment."
+    },
+    {
+      "question": "What is melanocytic nevi?",
+      "answer": "Melanocytic Nevi or moles are pigment formations in the skin that are generally harmless. However, if their shape or color changes, they should be examined by a doctor."
+    },
+    {
+      "question": "What is a vascular lesion?",
+      "answer": "Vascular lesions are conditions where blood vessels in the skin develop abnormally, often appearing as red or blue spots. They are usually harmless, but some types may require treatment."
+    }
+  ],
+  "gejala": [
+    {
+      "question": "What are the early signs of skin cancer?",
+      "answer": "Early signs include lumps that do not heal, scaly patches, or changes in the shape and color of moles."
+    },
+    {
+      "question": "What are the symptoms of melanoma?",
+      "answer": "Symptoms of melanoma include changes in the shape or color of moles, bleeding, itching or pain, and the appearance of unusual new moles."
+    },
+    {
+      "question": "What are the symptoms of basal cell carcinoma?",
+      "answer": "Symptoms of basal cell carcinoma include small skin-colored or pink lumps that may ulcerate and are slow to heal. They usually appear in areas frequently exposed to the sun, such as the face and neck."
+    },
+    {
+      "question": "What are the symptoms of actinic keratosis?",
+      "answer": "Symptoms of actinic keratosis include rough, scaly, and red skin in areas frequently exposed to sunlight."
+    },
+    {
+      "question": "What are the symptoms of benign keratosis?",
+      "answer": "Symptoms of benign keratosis include hard skin lumps that may be brown or black. They are usually harmless and only require treatment if they cause pain or irritation."
+    },
+    {
+      "question": "What are the symptoms of dermatofibroma?",
+      "answer": "Symptoms of dermatofibroma include small, hard lumps that usually appear on sun-exposed skin, such as the arms or legs."
+    }
+  ],
+  "pencegahan": [
+    {
+      "question": "How to prevent skin cancer?",
+      "answer": "Avoid direct sun exposure, especially during peak hours. Use skin protectants such as sunscreen with high SPF and protective clothing."
+    },
+    {
+      "question": "What should be done if a new mole appears?",
+      "answer": "If you find a new mole or notice changes in an existing mole, consult a dermatologist for further examination."
+    },
+    {
+      "question": "Is sunscreen use important?",
+      "answer": "Yes, using sunscreen is very important to protect the skin from harmful UV rays. Make sure to use sunscreen with SPF 30 or higher and reapply every 2 hours."
+    }
+  ],
+  "perawatan":[
+    {
+      "question": "How to treat sunburned skin?",
+      "answer": "To treat sunburned skin, use moisturizers containing aloe vera or soothing creams. Avoid further exposure and drink plenty of water to aid the healing process."
+    },
+    {
+      "question": "What are the treatments for melanoma?",
+      "answer": "Treatments for melanoma include surgical removal of the tumor, chemotherapy, radiation therapy, and immunotherapy, depending on the severity."
+    }
+  ]  
+}
+ 
